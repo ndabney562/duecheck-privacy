@@ -14,8 +14,6 @@
 
 <br/>
 
-<br/>
-
 ## Overview
 
 `duecheck-privacy` provides the standalone public privacy policy linked from DueCheck's App Store listing and in-app paywall, confirming that vehicle inspection deadlines and maintenance logs stay on-device with no account or remote server.
@@ -35,12 +33,8 @@
 
 ## Connected Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top"><b>Cozy Weighted Guide</b><br/><sub>Editorial gift guide for weighted plush toys</sub><br/><a href="https://ndabney562.github.io/cozy-weighted-guide/"><b>Live</b></a> · <a href="https://github.com/ndabney562/cozy-weighted-guide">Repository</a></td>
-    <td width="50%" valign="top"><b>HiveMind Legal</b><br/><sub>Legal terms & privacy documentation</sub><br/><a href="https://ndabney562.github.io/hivemind-studio-legal/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-studio-legal">Repository</a></td>
-  </tr>
-</table>
+- **Cozy Weighted Guide** — Editorial gift guide for weighted plush toys · [**Live**](https://ndabney562.github.io/cozy-weighted-guide/) · [Repository](https://github.com/ndabney562/cozy-weighted-guide)
+- **HiveMind Legal** — Legal terms & privacy documentation · [**Live**](https://ndabney562.github.io/hivemind-studio-legal/) · [Repository](https://github.com/ndabney562/hivemind-studio-legal)
 
 <br/>
 
