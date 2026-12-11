@@ -6,15 +6,13 @@
   <img alt="DueCheck Privacy" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/duecheck-privacy-dark.svg" width="100%">
 </picture>
 
-<h1>DueCheck Privacy</h1>
+<br/>
 
-<p><b>Public privacy policy site for DueCheck confirming zero server storage and on-device vehicle data</b></p>
-
-<p><a href="https://ndabney562.github.io/duecheck-privacy/"><b>Visit Site</b></a> · <code>HTML · GitHub Pages · Zero-Server Privacy</code></p>
-
-<p><a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+<p><a href="https://ndabney562.github.io/duecheck-privacy/"><b>Visit Site</b></a> · <code>HTML · GitHub Pages · Zero-Server Privacy</code> · <a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
 
 </div>
+
+<br/>
 
 <br/>
 
@@ -37,10 +35,12 @@
 
 ## Connected Projects
 
-| Project | Relationship | Links |
-|---|---|---|
-| **Cozy Weighted Guide** | Editorial gift guide for weighted plush toys | [Live](https://ndabney562.github.io/cozy-weighted-guide/) · [Repository](https://github.com/ndabney562/cozy-weighted-guide) |
-| **HiveMind Legal** | Legal terms & privacy documentation | [Live](https://ndabney562.github.io/hivemind-studio-legal/) · [Repository](https://github.com/ndabney562/hivemind-studio-legal) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><b>Cozy Weighted Guide</b><br/><sub>Editorial gift guide for weighted plush toys</sub><br/><a href="https://ndabney562.github.io/cozy-weighted-guide/"><b>Live</b></a> · <a href="https://github.com/ndabney562/cozy-weighted-guide">Repository</a></td>
+    <td width="50%" valign="top"><b>HiveMind Legal</b><br/><sub>Legal terms & privacy documentation</sub><br/><a href="https://ndabney562.github.io/hivemind-studio-legal/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-studio-legal">Repository</a></td>
+  </tr>
+</table>
 
 <br/>
 
