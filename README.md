@@ -12,6 +12,9 @@
 
 </div>
 
+> [!TIP]
+> **TL;DR:** Public privacy policy for the DueCheck iOS garage tracker, confirming 100% on-device storage with zero server collection.
+
 <br/>
 
 ## Overview
