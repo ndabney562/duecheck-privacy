@@ -17,6 +17,10 @@
 
 <br/>
 
+## In plain English
+
+The privacy page for the DueCheck app: your vehicle details stay on your phone.
+
 ## Overview
 
 `duecheck-privacy` provides the standalone public privacy policy linked from DueCheck's App Store listing and in-app paywall, confirming that vehicle inspection deadlines and maintenance logs stay on-device with no account or remote server.
